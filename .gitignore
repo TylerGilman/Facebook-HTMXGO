@@ -1,0 +1,7 @@
+# build output
+bin/
+tmp/
+/facebookhtmx
+# local data
+*.db
+.env
